@@ -1,6 +1,7 @@
+import "./google-name.css";
 import './globals.css';
 import {site} from './data';
-export const metadata = {
+const originalMetadata = {
  metadataBase:new URL(site),
  verification:{google:'ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM'},
  title:'焼肉 ラッキー｜梅ヶ丘駅徒歩1分・九州産A5和牛の焼肉',
@@ -10,3 +11,5 @@ export const metadata = {
  twitter:{card:'summary_large_image',title:'焼肉 ラッキー',images:['/images/hero.jpg']}
 };
 export default function RootLayout({children}){return <html lang="ja"><body>{children}</body></html>}
+
+export const metadata = {...originalMetadata, title:"焼肉 ラッキー｜世田谷梅ヶ丘 和牛焼肉", openGraph:{...originalMetadata.openGraph,title:"焼肉 ラッキー｜世田谷梅ヶ丘 和牛焼肉"},twitter:{...originalMetadata.twitter,title:"焼肉 ラッキー｜世田谷梅ヶ丘 和牛焼肉"}};
