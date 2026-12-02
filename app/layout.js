@@ -2,6 +2,7 @@ import './globals.css';
 import {site} from './data';
 export const metadata = {
  metadataBase:new URL(site),
+ verification:{google:'ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM'},
  title:'焼肉 ラッキー｜梅ヶ丘駅徒歩1分・九州産A5和牛の焼肉',
  description:'梅ヶ丘駅南口徒歩約1分の焼肉 ラッキー。九州産A5和牛、ザブトンや赤身ロース、国産レモンのサワーをカウンターとテーブルで。電話03-5799-4729。営業時間・予約・アクセスを日本語と英語でご案内。',
  alternates:{canonical:site+'/'},robots:{index:true,follow:true},
